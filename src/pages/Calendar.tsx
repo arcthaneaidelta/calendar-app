@@ -25,7 +25,6 @@ import {
   MoreVertical
 } from "lucide-react";
 import { cn } from "../lib/utils";
-import { BookingModal } from "../components/BookingModal";
 import { useModalStore } from "../store/useModalStore";
 
 const CLASSES = [
